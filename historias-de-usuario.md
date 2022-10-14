@@ -11,4 +11,4 @@
 | [HU05](HU05) | Obtener detalle de una tarea | Como usuario quiero poder ver el detalle de una tarea realizada. | Rafael Ortíz | 
 | [HU06](HU06) | Actualizar el formato de un archivo | Como usuario quiero poder cambiar el formato de un archivo creado previamente. | Rafael Ortíz  | 
 | [HU07](HU07) | Eliminar una tarea|Como usuario quiero poder eliminar una tarea creada previamente. | Luis Eduardo Padilla | 
-| [HU08](HU08) | Descargar un archivo | Como usuario quiero poder descargar
+| [HU08](HU08) | Descargar un archivo | Como usuario quiero poder descargar| Luis Eduardo Padilla | 
