@@ -1,19 +1,19 @@
 ### ARQUITECTURA - INICIAL
 -----------------
 
-- Diagrama de clases 
+- Diagrama de Clases
 
 ![Diagrama de clases drawio (1)](https://user-images.githubusercontent.com/98711886/195745229-cbed1c90-f916-4dad-a464-751927267734.png)
 
 -----------------
 
-- Diagrama de clases 
+- Diagrama de Componentes 
 
 ![DiagramaComponentes](https://user-images.githubusercontent.com/98785911/195745318-c24bfdad-32ee-46b2-8f46-f01ee8b5b911.jpeg)
 
 -----------------
 
-- Diagrama de clases 
+- Diagrama de Despliegues 
 
 ![DiagramaDespliegue](https://user-images.githubusercontent.com/98785911/195745350-5d4e35c2-14d1-47e4-8fc0-59d37c318cbd.jpeg)
 
