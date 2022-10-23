@@ -3,7 +3,7 @@
 
 - Diagrama de Clases
 
-![Diagrama de clases drawio (1)](https://user-images.githubusercontent.com/98711886/195745229-cbed1c90-f916-4dad-a464-751927267734.png)
+![Diagrama de clases drawio (1)](https://user-images.githubusercontent.com/98711886/197389746-572fc8c3-b1aa-4a7d-b68a-a277eddfe3e9.png))
 
 -----------------
 
